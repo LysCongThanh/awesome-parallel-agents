@@ -54,6 +54,7 @@ Start, track, and coordinate many agent sessions.
 - [Gas Town](https://github.com/gastownhall/gastown) - Multi-agent workspace manager with Git-backed persistent work tracking.
 - [Nimbalyst](https://github.com/nimbalyst/nimbalyst) - Visual workspace for Claude Code, Codex, and OpenCode sessions in parallel worktrees (formerly Crystal).
 - [Paradev](https://github.com/ParadevAI/Paradev) - Desktop app that gives each task its own worktree, branch, and terminals for any CLI agent (formerly Superset).
+- [ProPR](https://github.com/integry/propr) - Runs agents in parallel Docker containers and Git worktrees, turning GitHub issues into reviewable PRs.
 - [Sculptor](https://github.com/imbue-ai/sculptor) - Desktop app for running coding agents in parallel; research preview.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - Kanban board that dispatches tasks to Claude Code, Codex, and other agents, each in its own worktree.
 
