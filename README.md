@@ -88,6 +88,7 @@ Check agent output before it lands.
 - [Claude Code Action](https://github.com/anthropics/claude-code-action) - GitHub Action that runs Claude Code on PRs and issues.
 - [Codex Action](https://github.com/openai/codex-action) - GitHub Action that runs Codex in CI.
 - [Kibitz](https://github.com/kibitzsh/kibitz) - Live decoded feed of actions from multiple Claude Code and Codex sessions.
+- [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree) - Checks which Vite build Playwright loaded.
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - Open-source AI pull request reviewer for GitHub, GitLab, Bitbucket, and Azure DevOps.
 - [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) - GitHub Action that runs Gemini CLI for review and triage.
 
